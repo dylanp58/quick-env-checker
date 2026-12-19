@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "quick-env-checker"
+version = "0.4.6"
+description = "Lightweight Python CLI utility (a5c015) for env checker with clean stdout formatting."
+authors = [{ name = "dylanp58" }]
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "BSD-3-Clause" }
+dependencies = []
+
+[project.scripts]
+env-checker = "env_checker.cli:main"
